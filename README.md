@@ -121,7 +121,7 @@ PowerShell → Als Administrator ausführen
 Repository klonen:
 
 ```powershell
-git clone https://github.com/USERNAME/TLS12-Enable.git
+git clone https://github.com/szaboatti/TLS12-Enable.git
 ```
 
 oder das Skript direkt herunterladen.
